@@ -29,8 +29,6 @@ public class kadaidb {
             // 2. DBと接続する
             con = DriverManager.getConnection(DB_URL, DB_USER, DB_PASS);
 
-            // 4. DBとやりとりする窓口（PreparedStatementオブジェクト）の作成
-            // 💡 課題のテーブル 'person' とカラム 'id', 'name', 'age' を使用するように修正
             String sql = "SELECT name, age FROM person WHERE id = ?";
             pstmt = con.prepareStatement(sql);
 
